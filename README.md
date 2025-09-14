@@ -1,0 +1,1 @@
+A comprehensive Titanic survival prediction project using multiple machine learning algorithms (Logistic Regression, KNN, Naive Bayes, Decision Tree, Random Forest, AdaBoost, XGBoost, and SVM) with data preprocessing, feature engineering, evaluation metrics, and confusion matrix visualization.
